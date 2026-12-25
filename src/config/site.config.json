@@ -1,0 +1,36 @@
+{
+  "slug": "stockpar",
+  "siteId": "G16-stockpar",
+  "brandName": "StockPar",
+  "tagline": "Small-Team Stock Counting & Reorder Control",
+  "niche": "Small teams managing physical stock counts and reorders",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/stockpar",
+  "ga4MeasurementId": "",
+  "productName": "Small Stock Inventory Control Kit",
+  "productShortName": "Inventory Control Kit",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_QweSTFPNOpPTfL395OaR4",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "architect-slate",
+  "heroImage": "/images/stockpar-hero.jpg",
+  "guideSlugs": [
+    "reorder-point-safety-stock-formula",
+    "inventory-turnover-abc-cycle-count"
+  ],
+  "tools": [
+    "/tools/reorder-point-calculator/",
+    "/tools/eoq-par-estimator/",
+    "/tools/inventory-turnover-calculator/",
+    "/tools/abc-cycle-count-tool/"
+  ],
+  "theme": {
+    "bg": "#F5F8F8",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#0D9488",
+    "accent_soft": "#CCFBF1",
+    "secondary": "#334155"
+  }
+}

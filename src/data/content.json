@@ -1,0 +1,1860 @@
+{
+  "slug": "stockpar",
+  "siteId": "G16-stockpar",
+  "brandName": "StockPar",
+  "designVariant": "architect-slate",
+  "tagline": "Small-Team Stock Counting & Reorder Control",
+  "siteUrl": "https://stockpar.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_QweSTFPNOpPTfL395OaR4",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Small Stock Inventory Control Kit",
+  "productShortName": "Inventory Control Kit",
+  "serviceOnly": false,
+  "niche": "Small teams managing physical stock counts and reorders",
+  "hero": {
+    "eyebrow": "Reorder points, stock counts and par levels for small teams",
+    "titleHtml": "Know what to reorder, how much to order — <em>and when the stock actually runs out.</em>",
+    "lead": "StockPar turns daily use, lead times, pack sizes and count history into reorder points, par levels and a cycle-count plan a small team can keep up with. Use the free calculators to set the numbers, then run counts and reorders from one offline workbook.",
+    "primaryCta": "Try the free reorder point calculator",
+    "secondaryCta": "Get the $19 stock kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for small teams and stockrooms",
+      "Workbook works offline"
+    ],
+    "chip": "For small teams managing physical stock",
+    "badgeLabel": "Sample SKU cover",
+    "badgeValue": "18 days",
+    "badgeNote": "on hand · 9-day lead time",
+    "heroAlt": "Small stockroom shelves with bin labels, count sheets and a reorder clipboard"
+  },
+  "seo": {
+    "homeTitle": "Reorder Point, EOQ & Inventory Turnover Calculators | StockPar",
+    "homeDescription": "Free inventory calculators for small teams: set reorder points and safety stock, calculate EOQ and par levels, measure turnover and days of supply, and classify SKUs for ABC cycle counting — plus a $19 stock control kit.",
+    "proKitTitle": "StockPar Small Stock Inventory Control Kit — $19 Offline Workbook",
+    "proKitDescription": "Control small-team stock with four linked worksheets: stock ledger, reorder points, count sheet and ABC cycle count plan. Reorder points, safety stock, par levels and count schedules in one offline kit. One-time $19.",
+    "guidesTitle": "Reorder Point, Inventory Turnover & Cycle Count Guides | StockPar",
+    "guidesDescription": "Practical guides for small teams: calculate reorder points and safety stock, use EOQ and par levels, measure inventory turnover and days of supply, and build an ABC cycle count schedule."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to control stock",
+    "title": "From “we will count it at month end” to a reorder point you can trust.",
+    "lead": "Small stockrooms lose money in two directions: stockouts on the items that sell and dead stock on the items that do not. StockPar puts daily use, lead time, pack size and count results into one system so reorder decisions are based on numbers rather than the last person who walked the shelves.",
+    "beforeTag": "Before StockPar",
+    "beforeTitle": "Guessing orders, finding stockouts late.",
+    "beforeLead": "Reorders are placed when someone notices the shelf looks low. Lead times are remembered roughly, pack sizes are ignored and the month-end count never quite matches the system. Some items sit for a year while the fast movers go out of stock on a Friday.",
+    "beforeItems": [
+      "Reorder decisions made from a visual guess instead of daily use and lead time.",
+      "Safety stock set by feel, so stockouts and overstock hit in the same month.",
+      "Count sheets with no expected quantity, so variances are hard to explain.",
+      "No ABC view, so every SKU gets the same attention or none at all."
+    ],
+    "afterTag": "With StockPar",
+    "afterTitle": "Counted, reordered, right-sized.",
+    "afterLead": "You calculate a reorder point and par level for each SKU, count on a schedule that matches item value and stockout risk, and use the same sheet for the count and the reorder decision.",
+    "afterItems": [
+      "A reorder point that includes lead demand and safety stock for each SKU.",
+      "An order quantity and par level that respect pack size and review period.",
+      "A count sheet with expected quantity, counted quantity and variance.",
+      "An ABC cycle count plan that spends count hours on the items that matter."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Stock Inventory Control Workbook",
+        "description": "Four linked worksheets: Stock Ledger, Reorder Points, Count Sheet and ABC & Cycle Count.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Reorder Point & Count Sheet Pack",
+        "description": "Printable count sheets, reorder cards and a variance review page for the stockroom clipboard.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "ABC Cycle Count Planner",
+        "description": "A one-page reference for ABC classification, count frequency, safety stock and reorder point math.",
+        "file": "PDF"
+      },
+      {
+        "icon": "CSV",
+        "title": "SKU & Supplier Starter",
+        "description": "Editable rows for SKU, supplier, daily use, lead time, pack size, reorder point, par level and bin location.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the stock workbook before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the Small Stock Inventory Control Kit — built for a team counting from a clipboard and reordering from a supplier list.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One stockroom, one set of numbers.",
+    "sideLead": "Set the reorder point, check par levels, count against expected quantity and classify SKUs so the count schedule matches the value at risk.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: printable count sheets and reorder cards, an ABC cycle count planner and an editable SKU and supplier starter CSV.",
+    "imageAlt": "Illustrated preview of the StockPar stock ledger, reorder points, count sheet and ABC cycle count workbook tabs",
+    "tabs": [
+      {
+        "key": "ledger",
+        "label": "Stock Ledger",
+        "sheetTitle": "Stock_Ledger.xlsx · Main stockroom · Weekly view",
+        "columns": [
+          "SKU",
+          "On hand",
+          "Reorder pt",
+          "Lead days",
+          "Status"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "A-104 · Packaging tape",
+            "210",
+            "240",
+            "9",
+            "Order now"
+          ],
+          [
+            "B-221 · Shipping boxes",
+            "640",
+            "520",
+            "12",
+            "OK"
+          ],
+          [
+            "C-318 · Labels",
+            "1,250",
+            "1,500",
+            "7",
+            "Order now"
+          ],
+          [
+            "D-402 · Bubble wrap",
+            "180",
+            "160",
+            "14",
+            "Watch"
+          ]
+        ],
+        "highlight": [
+          "4 sample SKUs",
+          "2,280 on hand",
+          "2 to order now",
+          "9–14 day lead",
+          "Count Friday"
+        ],
+        "footer": "On-hand quantities come from the weekly count; status compares on hand with the reorder point for each SKU.",
+        "pill": "2 SKUs to order"
+      },
+      {
+        "key": "reorder",
+        "label": "Reorder Points",
+        "sheetTitle": "Reorder_Points.xlsx · Safety stock by SKU",
+        "columns": [
+          "SKU",
+          "Daily use",
+          "Lead days",
+          "Safety",
+          "Reorder pt"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "A-104",
+            "28",
+            "9",
+            "45",
+            "297"
+          ],
+          [
+            "B-221",
+            "20",
+            "12",
+            "40",
+            "280"
+          ],
+          [
+            "C-318",
+            "60",
+            "7",
+            "90",
+            "510"
+          ],
+          [
+            "D-402",
+            "14",
+            "14",
+            "30",
+            "226"
+          ]
+        ],
+        "highlight": [
+          "4 SKUs",
+          "122 units/day",
+          "42 lead days",
+          "205 safety",
+          "1,313 reorder pts"
+        ],
+        "footer": "Reorder point equals daily use times lead days plus safety stock; safety stock covers demand and lead-time variation.",
+        "pill": "1,313 total reorder point"
+      },
+      {
+        "key": "count",
+        "label": "Count Sheet",
+        "sheetTitle": "Count_Sheet.xlsx · Friday cycle count",
+        "columns": [
+          "SKU",
+          "Location",
+          "Counted",
+          "Expected",
+          "Variance"
+        ],
+        "numericCols": [
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "A-104",
+            "A1",
+            "210",
+            "220",
+            "−10"
+          ],
+          [
+            "B-221",
+            "B3",
+            "640",
+            "640",
+            "0"
+          ],
+          [
+            "C-318",
+            "C2",
+            "1,250",
+            "1,240",
+            "+10"
+          ],
+          [
+            "D-402",
+            "D4",
+            "180",
+            "190",
+            "−10"
+          ]
+        ],
+        "highlight": [
+          "Counted",
+          "4 SKUs",
+          "2 variances",
+          "−10 / +10",
+          "Recount A-104"
+        ],
+        "footer": "Variance is counted minus expected; two or more variances trigger a recount before the next order is placed.",
+        "pill": "2 variances"
+      },
+      {
+        "key": "abc",
+        "label": "ABC & Cycle Count",
+        "sheetTitle": "ABC_Cycle_Count.xlsx · Annual plan",
+        "columns": [
+          "Class",
+          "SKUs",
+          "Value share",
+          "Counts/yr",
+          "Hours"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "A",
+            "18",
+            "72%",
+            "12",
+            "54.0"
+          ],
+          [
+            "B",
+            "42",
+            "21%",
+            "4",
+            "42.0"
+          ],
+          [
+            "C",
+            "120",
+            "7%",
+            "1",
+            "30.0"
+          ]
+        ],
+        "highlight": [
+          "180 SKUs",
+          "3 classes",
+          "100% value",
+          "504 counts",
+          "126 h / year"
+        ],
+        "footer": "Class A gets monthly counts, B quarterly and C annually; count hours assume 15 minutes per SKU count.",
+        "pill": "126 count hours / year"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will this work for a small stockroom with a few hundred SKUs?",
+      "a": "Yes. The workbook is row-based and ships with example rows, so you can add SKUs up to the limits of your spreadsheet app. A small stockroom or back-room team with 50 to a few hundred SKUs fits comfortably, especially when counts are scheduled by ABC class."
+    },
+    {
+      "q": "Is StockPar a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-SKU charges or renewals. The free calculators stay free, and the workbook, count sheets and starter list are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need inventory software or special barcode tools?",
+      "a": "No. The kit is a standard .xlsx workbook plus printable PDF count sheets and a .csv starter. It works with bins, labels and a clipboard; you can paste in numbers from a barcode scanner or existing system if you have one."
+    },
+    {
+      "q": "What is the difference between a reorder point and a par level?",
+      "a": "A reorder point is the stock level that triggers an order after allowing for lead-time demand and safety stock. A par level is the target quantity on hand, often set for a review period so the next order brings stock back to a healthy level."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set daily use, lead time or pack size for your SKUs, email support and we will help you get the kit running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A stockroom that stays under control.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding the reorder sheet every month, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "StockPar Small Stock Inventory Control Kit",
+    "cardTitle": "Reorder points, par levels, counts and ABC classification in one workbook.",
+    "cardLead": "A complete stock control kit for small teams: stock ledger, reorder points with safety stock, count sheets with variance and an ABC cycle count plan.",
+    "note": "No subscription. No per-SKU fees. Works offline.",
+    "features": [
+      "4-tab Stock Inventory Control Workbook (.xlsx)",
+      "Printable count sheets, reorder cards and variance review page (PDF)",
+      "ABC cycle count planner and formula reference card",
+      "SKU & supplier starter list (.csv) with daily use, lead time and pack size",
+      "Reorder point and par level formulas linked to the stock ledger",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Stock Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the kit does not fit your stockroom workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Small Stock Inventory Control Kit",
+    "heroEyebrow": "StockPar Inventory Control Kit",
+    "heroTitle": "Make reorder decisions from numbers, not from a glance at the shelf.",
+    "heroLead": "Stop reordering from memory and finding stockouts at the end of the week. Get one offline workbook that keeps the stock ledger, reorder points, par levels, count sheets and ABC cycle plan in sync.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-SKU charges. 14-day money-back guarantee.",
+    "cta": "Get the Stock Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a stock ledger, reorder points with safety stock, a count sheet and an ABC cycle count plan.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from a messy shelf to a counted stockroom.",
+    "stepsLead": "Set the reorder point and par level for each SKU once, count on the ABC schedule and place orders when the ledger says the stock has reached the trigger.",
+    "steps": [
+      {
+        "title": "Set daily use, lead time and pack size",
+        "description": "Enter each SKU with supplier, daily use, lead time, safety stock and pack size. The reorder point and par level calculate from those inputs."
+      },
+      {
+        "title": "Count against expected quantity",
+        "description": "Use the count sheet on the ABC schedule. Counted quantity is compared with expected quantity and the variance is recorded before the count is closed."
+      },
+      {
+        "title": "Reorder from the ledger and watch slow stock",
+        "description": "The stock ledger flags SKUs at or below the reorder point. Order the pack multiple that brings stock back to par and review slow-moving items before they tie up cash."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 stock kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the count sheets for the stockroom and reuse the formulas for every SKU.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators set one number. The kit runs the stockroom.",
+    "compareLead": "The free web calculators stay free. The kit is for small teams that want one place to keep reorder points, par levels, counts and the ABC schedule consistent across every SKU.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Reorder point",
+        "Calculate one SKU with demand and lead-time variation",
+        "Reorder Points tab with daily use, lead time, safety stock and reorder point"
+      ],
+      [
+        "Order quantity",
+        "Calculate EOQ and par level for one item",
+        "Reorder Points and Stock Ledger tabs with pack size and par level"
+      ],
+      [
+        "Stock count",
+        "Not included",
+        "Count Sheet with location, counted, expected and variance"
+      ],
+      [
+        "Reorder trigger",
+        "Check one SKU against a reorder point",
+        "Stock Ledger with on hand, reorder point and order-now status"
+      ],
+      [
+        "ABC classification",
+        "Classify one item by cumulative value",
+        "ABC & Cycle Count tab with class, SKU count, value share and count hours"
+      ],
+      [
+        "Printables",
+        "Not included",
+        "Printable count sheets, reorder cards and variance review page"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Kit questions",
+    "faqTitle": "A few things stock managers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The count sheets and planner are PDFs, and the starter list is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I use my own SKU codes and bin locations?",
+        "a": "Yes. The workbook stores your SKU code and bin location in text fields. Keep the SKU format consistent across the ledger, count sheet and printed labels so a count or reorder is quick to match."
+      },
+      {
+        "q": "How often should we count each SKU?",
+        "a": "The kit uses ABC logic: class A monthly, B quarterly and C annually. That spends count hours on the items with the most value and stockout risk. You can adjust the frequency for fast movers or high-theft items."
+      },
+      {
+        "q": "Does the kit include lead-time variation?",
+        "a": "The free reorder point calculator and formula card include demand variation and lead-time variation with a chosen service level. The workbook stores safety stock directly so you can enter the result from the calculator or your own service policy."
+      },
+      {
+        "q": "How is the kit delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help setting up daily use and lead times, email support and we will help you get the kit running."
+      }
+    ],
+    "buyTitle": "Get the StockPar Small Stock Inventory Control Kit",
+    "buyLead": "Everything you need to set reorder points, count against expected quantity and classify SKUs for cycle counting — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab stock ledger, reorder points, count sheet and ABC workbook (.xlsx)",
+      "Printable count sheets, reorder cards and variance review page (PDF)",
+      "SKU & supplier starter (.csv) plus an ABC cycle count planner",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "reorder-point-calculator",
+      "name": "Reorder Point & Safety Stock Calculator",
+      "navLabel": "Reorder Point Calculator",
+      "navHint": "Safety stock and order trigger",
+      "cardTitle": "Reorder Point & Safety Stock Calculator",
+      "cardDescription": "Calculate safety stock and reorder point from daily use, lead time, demand variation, lead-time variation and service level.",
+      "cardCta": "Set a reorder point",
+      "icon": "gauge",
+      "seoTitle": "Reorder Point & Safety Stock Calculator (Free) | StockPar",
+      "seoDescription": "Free reorder point calculator: enter daily use, lead time, demand standard deviation, lead-time standard deviation and service level to get safety stock, reorder point and stock cover days.",
+      "eyebrow": "Free reorder tool",
+      "heroTitle": "Reorder Point & Safety Stock Calculator",
+      "heroLead": "Set the stock level that triggers an order before a stockout reaches the shelf.",
+      "metaPills": [
+        "No sign-up",
+        "Safety stock + service level",
+        "Works on mobile"
+      ],
+      "intro": "A reorder point is not a guess about what looks low. It is the demand expected during the lead time plus a safety buffer for the fact that demand and delivery dates vary. This calculator uses daily use, lead time, demand and lead-time standard deviations and a service level to produce a reorder point, safety stock and days of cover from current stock.",
+      "formulaTitle": "How the reorder point and safety stock are calculated",
+      "formulaLead": "Lead-time demand is multiplied out directly. Safety stock uses the combined variance of demand and lead time with a service-level z-score.",
+      "formulas": [
+        {
+          "label": "Lead-time demand",
+          "code": "Daily use × Lead time in days",
+          "note": "This is the stock expected to be consumed while the next order is on its way."
+        },
+        {
+          "label": "Combined variance",
+          "code": "Lead time × Demand SD² + Daily use² × Lead-time SD²",
+          "note": "The formula covers both uneven daily use and suppliers who deliver late or early."
+        },
+        {
+          "label": "Safety stock",
+          "code": "Service-level z × Square root(Combined variance)",
+          "note": "z is 1.28 for 90%, 1.65 for 95% and 2.33 for 99% service level."
+        },
+        {
+          "label": "Reorder point",
+          "code": "Lead-time demand + Safety stock",
+          "note": "Place the next order when on-hand stock reaches this level."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Daily use",
+            "Average units sold or consumed per day",
+            "18"
+          ],
+          [
+            "Lead-time demand",
+            "18 × 9 days",
+            "162 units"
+          ],
+          [
+            "Demand variability",
+            "9 × 5²",
+            "225"
+          ],
+          [
+            "Lead-time variability",
+            "18² × 2²",
+            "1,296"
+          ],
+          [
+            "Safety stock",
+            "1.65 × √(225 + 1,296)",
+            "64.4 units"
+          ],
+          [
+            "Reorder point",
+            "162 + 64.4",
+            "226.4 units"
+          ],
+          [
+            "Stock cover",
+            "120 on hand ÷ 18 per day",
+            "6.7 days"
+          ],
+          [
+            "Order status",
+            "120 on hand ≤ 226.4 reorder point",
+            "Order now"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a reorder point for a real SKU",
+      "steps": [
+        "Calculate daily use from recent history. Use the last 8–12 weeks of sales or consumption and exclude one-off bulk orders.",
+        "Use the supplier's real lead time in calendar days, including order day and receiving day. If delivery varies, use the average and record the variation.",
+        "Estimate demand standard deviation from daily or weekly usage. A quick way is to look at how far typical daily use swings around the average.",
+        "Estimate lead-time standard deviation from late and early deliveries. A supplier that is always two days late has low variation but a longer lead time.",
+        "Choose a service level. 95% is a sensible default for most small teams; 99% suits critical items and 90% suits low-risk or cheap items.",
+        "Compare the reorder point with current stock and cover days. If the stock is already below the trigger, place the order and update the ledger."
+      ],
+      "notes": [
+        {
+          "heading": "Safety stock is insurance with a visible premium",
+          "body": "Safety stock protects against a busy week or a late delivery. Higher service levels need more safety stock, which ties up cash and shelf space. That is not a reason to set it to zero; it is a reason to choose the service level per SKU. A cheap item with a stable supplier can run at 90%; a critical component that stops a production line may justify 99%."
+        },
+        {
+          "heading": "Lead-time variation is not the same as a long lead time",
+          "body": "A supplier who always takes 21 days has a long lead time but low variation. A supplier who usually takes 7 days but sometimes takes 14 has a shorter average lead time and much higher variation. The reorder point formula handles both: lead time increases lead-time demand, while variation increases safety stock. Review both whenever a supplier changes or a delivery misses its window."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What service level should a small stockroom use?",
+          "a": "95% is a practical default for most items. Use 99% for critical or high-margin items where a stockout is expensive, and 90% for low-risk, cheap or slow-moving items where holding extra stock costs more than an occasional stockout."
+        },
+        {
+          "q": "How do I estimate daily demand standard deviation?",
+          "a": "Use daily or weekly usage history. If daily use averages 18 units and typically ranges from 10 to 26, a standard deviation near 5 is a reasonable first estimate. Recalculate after a few months with the actual count and sales data."
+        },
+        {
+          "q": "Why is my reorder point higher than expected?",
+          "a": "Safety stock grows when demand or lead time varies. A high service level, a long lead time or an unreliable supplier all raise the reorder point. Check whether the variation is real or caused by one bulk order or a data-entry error in the history."
+        }
+      ],
+      "calc": {
+        "title": "Reorder Point & Safety Stock Calculator",
+        "subtitle": "Daily use, lead time and variation to safety stock and a reorder trigger.",
+        "kicker": "Reorder point",
+        "note": "Use recent daily use and real supplier lead time. Compare the result with current stock before ordering.",
+        "presets": [
+          {
+            "key": "packaging-tape",
+            "label": "Packaging tape · 18/day",
+            "values": {
+              "dailyDemand": 18,
+              "leadTimeDays": 9,
+              "demandStdDev": 5,
+              "leadTimeStdDev": 2,
+              "serviceLevel": "95",
+              "currentStock": 120
+            }
+          },
+          {
+            "key": "fast-mover",
+            "label": "Fast mover · 60/day",
+            "values": {
+              "dailyDemand": 60,
+              "leadTimeDays": 7,
+              "demandStdDev": 12,
+              "leadTimeStdDev": 1.5,
+              "serviceLevel": "99",
+              "currentStock": 520
+            }
+          },
+          {
+            "key": "slow-item",
+            "label": "Slow item · 4/day",
+            "values": {
+              "dailyDemand": 4,
+              "leadTimeDays": 21,
+              "demandStdDev": 1.5,
+              "leadTimeStdDev": 3,
+              "serviceLevel": "90",
+              "currentStock": 160
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "dailyDemand",
+            "label": "Daily use",
+            "type": "number",
+            "default": 18,
+            "min": 0,
+            "step": 1,
+            "unit": "/day"
+          },
+          {
+            "key": "leadTimeDays",
+            "label": "Lead time",
+            "type": "number",
+            "default": 9,
+            "min": 0,
+            "max": 365,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "demandStdDev",
+            "label": "Daily demand SD",
+            "type": "number",
+            "default": 5,
+            "min": 0,
+            "step": 0.5,
+            "unit": "units"
+          },
+          {
+            "key": "leadTimeStdDev",
+            "label": "Lead-time SD",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 90,
+            "step": 0.5,
+            "unit": "days"
+          },
+          {
+            "key": "serviceLevel",
+            "label": "Service level",
+            "type": "select",
+            "default": "95",
+            "options": [
+              {
+                "value": "90",
+                "label": "90% (z = 1.28)"
+              },
+              {
+                "value": "95",
+                "label": "95% (z = 1.65)"
+              },
+              {
+                "value": "99",
+                "label": "99% (z = 2.33)"
+              }
+            ]
+          },
+          {
+            "key": "currentStock",
+            "label": "Current stock on hand",
+            "type": "number",
+            "default": 120,
+            "min": 0,
+            "step": 1,
+            "unit": "units"
+          }
+        ],
+        "compute": "var daily=Math.max(0,Number(v.dailyDemand));var lead=Math.max(0,Number(v.leadTimeDays));var demandSd=Math.max(0,Number(v.demandStdDev));var leadSd=Math.max(0,Number(v.leadTimeStdDev));var zMap={'90':1.28,'95':1.65,'99':2.33};var z=zMap[v.serviceLevel]||1.65;var current=Math.max(0,Number(v.currentStock));var leadDemand=daily*lead;var demandVar=lead*demandSd*demandSd;var leadVar=daily*daily*leadSd*leadSd;var safety=z*Math.sqrt(demandVar+leadVar);var reorderPoint=leadDemand+safety;var coverDays=daily>0?current/daily:0;var reorderGap=reorderPoint-current;var status=current<=reorderPoint?'Order now':'Hold';return {reorderPoint:reorderPoint,safetyStock:safety,coverDays:coverDays,orderStatus:status,leadDemand:leadDemand,zValue:z,demandVariability:demandVar,leadTimeVariability:leadVar,reorderGap:reorderGap,currentStock:current};",
+        "results": [
+          {
+            "key": "reorderPoint",
+            "label": "Reorder point",
+            "format": "number",
+            "digits": 1,
+            "sub": "Lead-time demand plus safety stock"
+          },
+          {
+            "key": "safetyStock",
+            "label": "Safety stock",
+            "format": "number",
+            "digits": 1,
+            "sub": "Buffer for demand and lead-time variation"
+          },
+          {
+            "key": "coverDays",
+            "label": "Stock cover",
+            "format": "number",
+            "digits": 1,
+            "sub": "Days of use left at current stock"
+          },
+          {
+            "key": "orderStatus",
+            "label": "Order status",
+            "format": "text",
+            "sub": "Current stock compared with the reorder point"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "leadDemand",
+            "label": "Lead-time demand",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "zValue",
+            "label": "Service-level z",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "demandVariability",
+            "label": "Demand variance term",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "leadTimeVariability",
+            "label": "Lead-time variance term",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "reorderGap",
+            "label": "Units above or below trigger",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "currentStock",
+            "label": "Current stock",
+            "format": "number",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.leadTimeStdDev > v.leadTimeDays * 0.5",
+            "level": "warn",
+            "text": "Lead-time variation is high relative to the lead time. Consider a backup supplier or a higher safety stock for this SKU."
+          },
+          {
+            "when": "v.serviceLevel === '99'",
+            "level": "info",
+            "text": "A 99% service level protects critical items but needs more safety stock. Check that the extra stock is worth the cash tied up."
+          },
+          {
+            "when": "v.currentStock <= m.reorderPoint",
+            "level": "warn",
+            "text": "Current stock is at or below the reorder point. Place the order and confirm the delivery date with the supplier."
+          },
+          {
+            "when": "m.reorderPoint > 0",
+            "level": "ok",
+            "text": "Review the reorder point when daily use or supplier lead time changes, not only at the annual stocktake."
+          }
+        ],
+        "copy": {
+          "title": "STOCKPAR — REORDER POINT",
+          "lines": [
+            "Daily use: {dailyDemand} · lead time: {leadTimeDays} days · service level: {serviceLevel}% (z {zValue})",
+            "Lead-time demand: {leadDemand} · safety stock: {safetyStock} · reorder point: {reorderPoint}",
+            "Current stock: {currentStock} · stock cover: {coverDays} days · status: {orderStatus}",
+            "Units above or below trigger: {reorderGap}"
+          ],
+          "footer": "Order when stock reaches the reorder point. Review the point when daily use or lead time changes."
+        }
+      }
+    },
+    {
+      "slug": "eoq-par-estimator",
+      "name": "Order Quantity (EOQ) & Par Level Estimator",
+      "navLabel": "EOQ & Par Estimator",
+      "navHint": "Order size, par and pack rounding",
+      "cardTitle": "Order Quantity (EOQ) & Par Level Estimator",
+      "cardDescription": "Calculate EOQ, round it to pack size, set par and order-up-to levels and see orders per year and holding cost.",
+      "cardCta": "Set order quantity",
+      "icon": "box",
+      "seoTitle": "EOQ & Par Level Estimator (Free) | StockPar",
+      "seoDescription": "Free EOQ and par level calculator: enter annual demand, order cost, unit cost, holding rate, lead time, safety stock, pack size and review period to get EOQ, par level and orders per year.",
+      "eyebrow": "Free order quantity tool",
+      "heroTitle": "Order Quantity (EOQ) & Par Level Estimator",
+      "heroLead": "Find an order size that balances ordering cost and holding cost, then round it to the pack your supplier ships.",
+      "metaPills": [
+        "No sign-up",
+        "EOQ + pack rounding",
+        "Works on mobile"
+      ],
+      "intro": "Ordering too often costs time and freight; ordering too much ties up cash and shelf space. EOQ finds the order size where the two costs balance, and par level sets the stock you want to return to after a review period. This calculator rounds EOQ to the supplier's pack size, then reports orders per year, par level, order-up-to level and estimated holding cost.",
+      "formulaTitle": "How EOQ and par level are calculated",
+      "formulaLead": "EOQ uses annual demand, order cost and annual holding cost per unit. Par and order-up-to levels add lead time, review period and safety stock.",
+      "formulas": [
+        {
+          "label": "Holding cost per unit",
+          "code": "Unit cost × Holding rate % ÷ 100",
+          "note": "Holding cost covers capital, space, insurance and obsolescence."
+        },
+        {
+          "label": "Economic order quantity",
+          "code": "Square root(2 × Annual demand × Order cost ÷ Holding cost per unit)",
+          "note": "The raw EOQ is then rounded up to the supplier's pack size."
+        },
+        {
+          "label": "Par level",
+          "code": "Daily use × Lead-time days + Safety stock",
+          "note": "Par is the trigger stock level for a continuous review item."
+        },
+        {
+          "label": "Order-up-to level",
+          "code": "Daily use × (Lead-time days + Review period) + Safety stock",
+          "note": "For periodic review, order enough to bring stock back to this level."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Daily use",
+            "6,480 annual demand ÷ 365",
+            "17.75 units"
+          ],
+          [
+            "Holding cost per unit",
+            "$8 × 22%",
+            "$1.76"
+          ],
+          [
+            "Raw EOQ",
+            "√(2 × 6,480 × $45 ÷ $1.76)",
+            "575.6 units"
+          ],
+          [
+            "EOQ cases",
+            "575.6 ÷ 12-pack, rounded up",
+            "48 cases"
+          ],
+          [
+            "EOQ units",
+            "48 × 12",
+            "576 units"
+          ],
+          [
+            "Orders per year",
+            "6,480 ÷ 575.6",
+            "11.3 orders"
+          ],
+          [
+            "Par level",
+            "17.75 × 9 days + 120 safety",
+            "279.8 units"
+          ],
+          [
+            "Order-up-to level",
+            "17.75 × (9 + 14) + 120",
+            "528.3 units"
+          ]
+        ]
+      },
+      "howToTitle": "How to choose an order quantity and par level",
+      "steps": [
+        "Enter annual demand from the last 12 months of usage. If the item is new, use a realistic forecast and revisit after two orders.",
+        "Enter the cost to place one order: admin time, freight and any supplier minimum. A flat estimate is fine as long as it is consistent.",
+        "Enter unit cost and a holding rate that includes capital, space, insurance and obsolescence. 20–25% is a common starting range.",
+        "Set lead time, safety stock and the supplier's pack size. EOQ is rounded up to whole packs so the order can actually be placed.",
+        "Choose a review period for the order-up-to level. A longer review period needs more stock on hand between reviews.",
+        "Compare the order quantity with storage space and cash. If the EOQ is larger than the shelf can hold, shorten the review period or negotiate smaller packs."
+      ],
+      "notes": [
+        {
+          "heading": "EOQ is a starting point, not a mandate",
+          "body": "The EOQ formula assumes stable demand and predictable costs, which is never perfectly true. Use it to see how sensitive the order size is to order cost and holding cost, then adjust for pack size, shelf space, supplier minimums and cash. A result near a pack multiple is easy to adopt; a result far from any pack multiple needs a business decision rather than blind rounding."
+        },
+        {
+          "heading": "Par level and order-up-to are not the same",
+          "body": "Par level is the reorder trigger for an item you review continuously: when stock reaches par, you order. Order-up-to is the target for an item reviewed on a fixed cycle: at each review you order enough to reach the target. Using the wrong one leads to either too much stock or too little, especially for items with long lead times."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the difference between EOQ and par level?",
+          "a": "EOQ is the order size that balances ordering and holding costs. Par level is a stock trigger or target that includes lead-time demand and safety stock. They answer different questions: how much to order versus when to order or how much to hold."
+        },
+        {
+          "q": "Should I always order the exact EOQ?",
+          "a": "No. Round the EOQ to the supplier's pack size and adjust for shelf space, cash and minimum order quantities. The formula gives a starting point; the actual order should be a quantity you can receive, store and sell before it ages."
+        },
+        {
+          "q": "What holding rate should I use?",
+          "a": "A 20–25% annual holding rate is a common planning range once capital, storage, insurance and obsolescence are included. Use a higher rate for perishable, bulky or fashion items and a lower rate for cheap, stable consumables."
+        }
+      ],
+      "calc": {
+        "title": "Order Quantity (EOQ) & Par Level Estimator",
+        "subtitle": "Annual demand, costs and pack size to EOQ, par level and orders per year.",
+        "kicker": "Order sizing",
+        "note": "EOQ is rounded to whole packs. Adjust for shelf space, cash and supplier minimums.",
+        "presets": [
+          {
+            "key": "packaging-6480",
+            "label": "Packaging · 6,480/year",
+            "values": {
+              "annualDemand": 6480,
+              "orderCost": 45,
+              "unitCost": 8,
+              "holdingPct": 22,
+              "leadTimeDays": 9,
+              "safetyStock": 120,
+              "packSize": 12,
+              "reviewPeriodDays": 14
+            }
+          },
+          {
+            "key": "fast-moving",
+            "label": "Fast mover · 18,000/year",
+            "values": {
+              "annualDemand": 18000,
+              "orderCost": 60,
+              "unitCost": 3.5,
+              "holdingPct": 25,
+              "leadTimeDays": 7,
+              "safetyStock": 220,
+              "packSize": 24,
+              "reviewPeriodDays": 10
+            }
+          },
+          {
+            "key": "slow-item",
+            "label": "Slow item · 900/year",
+            "values": {
+              "annualDemand": 900,
+              "orderCost": 35,
+              "unitCost": 22,
+              "holdingPct": 20,
+              "leadTimeDays": 21,
+              "safetyStock": 25,
+              "packSize": 6,
+              "reviewPeriodDays": 30
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "annualDemand",
+            "label": "Annual demand",
+            "type": "number",
+            "default": 6480,
+            "min": 0,
+            "max": 1000000,
+            "step": 10,
+            "unit": "units"
+          },
+          {
+            "key": "orderCost",
+            "label": "Cost per order",
+            "type": "number",
+            "default": 45,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "unitCost",
+            "label": "Unit cost",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "step": 0.25,
+            "prefix": "$"
+          },
+          {
+            "key": "holdingPct",
+            "label": "Holding rate",
+            "type": "range",
+            "default": 22,
+            "min": 5,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "leadTimeDays",
+            "label": "Lead time",
+            "type": "number",
+            "default": 9,
+            "min": 0,
+            "max": 365,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "safetyStock",
+            "label": "Safety stock",
+            "type": "number",
+            "default": 120,
+            "min": 0,
+            "step": 1,
+            "unit": "units"
+          },
+          {
+            "key": "packSize",
+            "label": "Pack size",
+            "type": "number",
+            "default": 12,
+            "min": 1,
+            "max": 1000,
+            "step": 1,
+            "unit": "units"
+          },
+          {
+            "key": "reviewPeriodDays",
+            "label": "Review period",
+            "type": "number",
+            "default": 14,
+            "min": 0,
+            "max": 180,
+            "step": 1,
+            "unit": "days"
+          }
+        ],
+        "compute": "var annual=Math.max(0,Number(v.annualDemand));var orderCost=Math.max(0,Number(v.orderCost));var unitCost=Math.max(0,Number(v.unitCost));var holdingPct=Math.max(0,Number(v.holdingPct));var lead=Math.max(0,Number(v.leadTimeDays));var safety=Math.max(0,Number(v.safetyStock));var pack=Math.max(1,Math.round(Number(v.packSize)));var review=Math.max(0,Number(v.reviewPeriodDays));var daily=annual/365;var holdingCostPerUnit=unitCost*holdingPct/100;var eoqRaw=holdingCostPerUnit>0?Math.sqrt(2*annual*orderCost/holdingCostPerUnit):0;var eoqCases=eoqRaw>0?Math.ceil(eoqRaw/pack):0;var eoqUnits=eoqCases*pack;var ordersPerYear=eoqRaw>0?annual/eoqRaw:0;var parLevel=daily*lead+safety;var orderUpTo=daily*(lead+review)+safety;var avgInventory=eoqRaw/2+safety;var annualHoldingCost=avgInventory*holdingCostPerUnit;return {eoqUnits:eoqUnits,ordersPerYear:ordersPerYear,parLevel:parLevel,orderUpTo:orderUpTo,eoqRaw:eoqRaw,eoqCases:eoqCases,holdingCostPerUnit:holdingCostPerUnit,avgInventory:avgInventory,annualHoldingCost:annualHoldingCost,dailyUse:daily};",
+        "results": [
+          {
+            "key": "eoqUnits",
+            "label": "EOQ rounded to packs",
+            "format": "integer",
+            "sub": "Whole supplier packs per order"
+          },
+          {
+            "key": "ordersPerYear",
+            "label": "Orders per year",
+            "format": "number",
+            "digits": 1,
+            "sub": "Annual demand ÷ raw EOQ"
+          },
+          {
+            "key": "parLevel",
+            "label": "Par level",
+            "format": "number",
+            "digits": 1,
+            "sub": "Daily use × lead time + safety stock"
+          },
+          {
+            "key": "orderUpTo",
+            "label": "Order-up-to level",
+            "format": "number",
+            "digits": 1,
+            "sub": "Lead time plus review period plus safety stock"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "eoqRaw",
+            "label": "Raw EOQ before packs",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "eoqCases",
+            "label": "EOQ packs",
+            "format": "integer"
+          },
+          {
+            "key": "holdingCostPerUnit",
+            "label": "Holding cost per unit",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "avgInventory",
+            "label": "Average inventory (units)",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "annualHoldingCost",
+            "label": "Annual holding cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "dailyUse",
+            "label": "Daily use",
+            "format": "number",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.holdingPct > 30",
+            "level": "info",
+            "text": "A holding rate above 30% is high. Check whether space, obsolescence or spoilage really cost that much for this item."
+          },
+          {
+            "when": "v.reviewPeriodDays > 21",
+            "level": "info",
+            "text": "A review period over three weeks needs a higher order-up-to level to cover demand between reviews."
+          },
+          {
+            "when": "m.ordersPerYear > 24",
+            "level": "info",
+            "text": "More than two orders a month is a lot of ordering work. A larger pack or a higher order quantity may reduce freight and admin time."
+          },
+          {
+            "when": "m.eoqUnits > 0",
+            "level": "ok",
+            "text": "Compare the rounded EOQ with shelf space and cash before placing the next order."
+          }
+        ],
+        "copy": {
+          "title": "STOCKPAR — EOQ AND PAR LEVEL",
+          "lines": [
+            "Annual demand: {annualDemand} · order cost: {orderCost} · unit cost: {unitCost} · holding rate: {holdingPct}%",
+            "Raw EOQ: {eoqRaw} · EOQ rounded to {packSize}-unit packs: {eoqUnits} ({eoqCases} packs) · orders per year: {ordersPerYear}",
+            "Par level: {parLevel} · order-up-to level with {reviewPeriodDays}-day review: {orderUpTo}",
+            "Average inventory: {avgInventory} units · annual holding cost: {annualHoldingCost}"
+          ],
+          "footer": "Adjust the rounded order for shelf space, cash and supplier minimums. Recalculate when annual demand or costs change."
+        }
+      }
+    },
+    {
+      "slug": "inventory-turnover-calculator",
+      "name": "Inventory Turnover & Days-of-Supply Calculator",
+      "navLabel": "Inventory Turnover Calculator",
+      "navHint": "Turns, days of supply and excess",
+      "cardTitle": "Inventory Turnover & Days-of-Supply Calculator",
+      "cardDescription": "Calculate inventory turnover, days of supply, target inventory, excess stock, carrying cost and slow-moving share.",
+      "cardCta": "Check turnover",
+      "icon": "gauge",
+      "seoTitle": "Inventory Turnover & Days-of-Supply Calculator (Free) | StockPar",
+      "seoDescription": "Free inventory turnover calculator: enter annual COGS, average inventory, target turns, carrying cost rate and slow-moving stock to see turnover, days of supply, excess inventory and cash tied up.",
+      "eyebrow": "Free stock performance tool",
+      "heroTitle": "Inventory Turnover & Days-of-Supply Calculator",
+      "heroLead": "See how fast stock turns, how many days it covers and how much cash sits in excess inventory.",
+      "metaPills": [
+        "No sign-up",
+        "Turns + days supply",
+        "Works on mobile"
+      ],
+      "intro": "Stock that sits on a shelf earns nothing. Inventory turnover shows how many times the stock is sold and replaced in a year, and days of supply translates that into how long the current average stock would last. This calculator also compares average stock with a target turnover, estimates excess inventory and carrying cost and shows the share tied up in slow-moving items.",
+      "formulaTitle": "How inventory turnover and days of supply are calculated",
+      "formulaLead": "Turnover divides annual cost of goods sold by average inventory. Days of supply is 365 divided by turnover. Target inventory and excess stock come from the target turns figure.",
+      "formulas": [
+        {
+          "label": "Inventory turnover",
+          "code": "Annual COGS ÷ Average inventory",
+          "note": "Use cost of goods sold, not revenue, so the ratio reflects what the stock cost."
+        },
+        {
+          "label": "Days of supply",
+          "code": "365 ÷ Inventory turnover",
+          "note": "How long average stock would last at the current sales rate."
+        },
+        {
+          "label": "Target inventory",
+          "code": "Annual COGS ÷ Target turnover",
+          "note": "The average inventory needed to hit your target turns."
+        },
+        {
+          "label": "Excess inventory",
+          "code": "Max(0, Average inventory − Target inventory)",
+          "note": "Cash that could be released if stock matched the target turnover."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Annual COGS",
+            "Cost of goods sold for the year",
+            "$420,000"
+          ],
+          [
+            "Average inventory",
+            "(Opening + closing) ÷ 2, or a count average",
+            "$68,000"
+          ],
+          [
+            "Inventory turnover",
+            "$420,000 ÷ $68,000",
+            "6.18 turns"
+          ],
+          [
+            "Days of supply",
+            "365 ÷ 6.18",
+            "59.1 days"
+          ],
+          [
+            "Target inventory",
+            "$420,000 ÷ 8 turns",
+            "$52,500"
+          ],
+          [
+            "Excess inventory",
+            "$68,000 − $52,500",
+            "$15,500"
+          ],
+          [
+            "Carrying cost",
+            "$68,000 × 22%",
+            "$14,960"
+          ],
+          [
+            "Slow-moving share",
+            "$6,500 ÷ $68,000",
+            "9.6%"
+          ]
+        ]
+      },
+      "howToTitle": "How to review inventory turnover without chasing the wrong number",
+      "steps": [
+        "Enter annual cost of goods sold from the last 12 months, excluding shipping revenue and any unrelated income.",
+        "Average inventory across the year, either from monthly balance snapshots or from regular count values. One year-end count can distort a seasonal business.",
+        "Set a target turnover based on your category and cash needs. Compare with your own history before aiming at an industry benchmark.",
+        "Enter the carrying cost rate and the value of slow-moving or dead stock. These two lines show how much cash is locked up.",
+        "Compare average inventory with target inventory. A positive excess figure is cash that could be released by ordering less or clearing slow stock.",
+        "Review the trend by quarter. Turnover falls when buying ahead of demand and rises when stockouts cause lost sales; neither is visible from a single month."
+      ],
+      "notes": [
+        {
+          "heading": "High turnover is not always good",
+          "body": "Turnover can rise because stock is managed better or because the shelves are empty. Pair the turnover number with stockout counts and days of supply. An item that turns 20 times a year but is out of stock every other week is not performing; it is understocked. The reorder point calculation is the check on whether the fast turnover is healthy or starving sales."
+        },
+        {
+          "heading": "Use cost, not revenue, in the ratio",
+          "body": "Inventory turnover should compare the cost of the stock with the cost of what was sold. Using revenue inflates turnover and makes the stock look more productive than it is, especially for high-margin items. If your accounting system reports revenue only, multiply by the gross margin to get an approximate COGS figure and note the assumption."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good inventory turnover rate for a small team?",
+          "a": "It depends on the category. A fast-moving consumable business may turn 10–15 times a year, while a furniture or specialty stockroom may turn 3–5 times. Compare with your own history and with the days of supply you need to meet demand without holding excess cash."
+        },
+        {
+          "q": "Should I include slow-moving stock in average inventory?",
+          "a": "Yes, average inventory should include all stock you own. Then report slow-moving value separately so the reason for the low turnover is visible. Excluding dead stock makes the ratio look better without freeing any cash."
+        },
+        {
+          "q": "What does negative excess inventory mean?",
+          "a": "It means average inventory is below the target for your desired turnover, which may be fine or may indicate stockout risk. Check stockout counts and reorder points before deciding to buy more; the target turnover is a planning choice, not a mandate."
+        }
+      ],
+      "calc": {
+        "title": "Inventory Turnover & Days-of-Supply Calculator",
+        "subtitle": "COGS and average inventory to turns, days of supply and excess stock.",
+        "kicker": "Inventory performance",
+        "note": "Use cost of goods sold and a real average inventory, not a single year-end count.",
+        "presets": [
+          {
+            "key": "mid-size",
+            "label": "Mid-size stockroom",
+            "values": {
+              "cogsAnnual": 420000,
+              "avgInventory": 68000,
+              "targetTurns": 8,
+              "carryingPct": 22,
+              "slowMovingValue": 6500
+            }
+          },
+          {
+            "key": "fast-turn",
+            "label": "Fast-turning consumables",
+            "values": {
+              "cogsAnnual": 900000,
+              "avgInventory": 60000,
+              "targetTurns": 15,
+              "carryingPct": 20,
+              "slowMovingValue": 3000
+            }
+          },
+          {
+            "key": "overstocked",
+            "label": "Overstocked stockroom",
+            "values": {
+              "cogsAnnual": 300000,
+              "avgInventory": 95000,
+              "targetTurns": 8,
+              "carryingPct": 25,
+              "slowMovingValue": 18000
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "cogsAnnual",
+            "label": "Annual COGS",
+            "type": "number",
+            "default": 420000,
+            "min": 0,
+            "step": 1000,
+            "prefix": "$"
+          },
+          {
+            "key": "avgInventory",
+            "label": "Average inventory",
+            "type": "number",
+            "default": 68000,
+            "min": 0,
+            "step": 1000,
+            "prefix": "$"
+          },
+          {
+            "key": "targetTurns",
+            "label": "Target turnover",
+            "type": "number",
+            "default": 8,
+            "min": 0.5,
+            "max": 30,
+            "step": 0.5,
+            "unit": "turns"
+          },
+          {
+            "key": "carryingPct",
+            "label": "Carrying cost rate",
+            "type": "range",
+            "default": 22,
+            "min": 5,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "slowMovingValue",
+            "label": "Slow-moving stock value",
+            "type": "number",
+            "default": 6500,
+            "min": 0,
+            "step": 500,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var cogs=Math.max(0,Number(v.cogsAnnual));var avgInv=Math.max(0,Number(v.avgInventory));var targetTurns=Math.max(0.1,Number(v.targetTurns));var carryPct=Math.max(0,Number(v.carryingPct));var slow=Math.max(0,Number(v.slowMovingValue));var turnover=avgInv>0?cogs/avgInv:0;var daysSupply=turnover>0?365/turnover:0;var targetInventory=targetTurns>0?cogs/targetTurns:0;var excessInventory=avgInv-targetInventory;var annualCarryCost=avgInv*carryPct/100;var slowShare=avgInv>0?Math.min(100,slow/avgInv*100):0;var cashRelease=Math.max(0,excessInventory);return {turnover:turnover,daysSupply:daysSupply,targetInventory:targetInventory,excessInventory:excessInventory,annualCarryCost:annualCarryCost,slowMovingValue:slow,slowShare:slowShare,cashRelease:cashRelease,avgInventory:avgInv,cogsAnnual:cogs};",
+        "results": [
+          {
+            "key": "turnover",
+            "label": "Inventory turnover",
+            "format": "number",
+            "digits": 2,
+            "sub": "Annual COGS ÷ average inventory"
+          },
+          {
+            "key": "daysSupply",
+            "label": "Days of supply",
+            "format": "number",
+            "digits": 1,
+            "sub": "365 ÷ turnover"
+          },
+          {
+            "key": "targetInventory",
+            "label": "Target inventory",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Average inventory for the target turns"
+          },
+          {
+            "key": "excessInventory",
+            "label": "Excess inventory",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Average inventory above the target level"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "annualCarryCost",
+            "label": "Annual carrying cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "slowMovingValue",
+            "label": "Slow-moving value",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "slowShare",
+            "label": "Slow-moving share",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "cashRelease",
+            "label": "Cash release potential",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "avgInventory",
+            "label": "Average inventory",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "cogsAnnual",
+            "label": "Annual COGS",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.turnover < 4",
+            "level": "warn",
+            "text": "Turnover below four times a year means stock sits for roughly three months. Check slow-moving value and whether the buying plan matches demand."
+          },
+          {
+            "when": "m.daysSupply > 90",
+            "level": "warn",
+            "text": "More than 90 days of supply ties up cash. Review open purchase orders and reduce the next order quantity for the slowest SKUs."
+          },
+          {
+            "when": "m.excessInventory > 0",
+            "level": "info",
+            "text": "Average inventory is above the target. The cash release potential is the amount above the target level, before any clearance costs."
+          },
+          {
+            "when": "m.turnover >= v.targetTurns",
+            "level": "ok",
+            "text": "Turnover meets the target. Check stockout counts before celebrating; fast turns with empty shelves is not healthy."
+          }
+        ],
+        "copy": {
+          "title": "STOCKPAR — INVENTORY TURNOVER",
+          "lines": [
+            "Annual COGS: {cogsAnnual} · average inventory: {avgInventory}",
+            "Turnover: {turnover} turns · days of supply: {daysSupply} · target: {targetTurns} turns",
+            "Target inventory: {targetInventory} · excess inventory: {excessInventory} · cash release potential: {cashRelease}",
+            "Annual carrying cost: {annualCarryCost} · slow-moving stock: {slowMovingValue} ({slowShare})"
+          ],
+          "footer": "Pair turnover with stockout counts and reorder points before changing buying habits."
+        }
+      }
+    },
+    {
+      "slug": "abc-cycle-count-tool",
+      "name": "ABC Inventory Value & Cycle Count Classifier",
+      "navLabel": "ABC Cycle Count Tool",
+      "navHint": "ABC class, counts and hours",
+      "cardTitle": "ABC Inventory Value & Cycle Count Classifier",
+      "cardDescription": "Classify a SKU by cumulative value share, set its count frequency and estimate count hours from units and unit cost.",
+      "cardCta": "Classify a SKU",
+      "icon": "list",
+      "seoTitle": "ABC Inventory Value & Cycle Count Classifier (Free) | StockPar",
+      "seoDescription": "Free ABC inventory classifier: enter item annual value, total value, cumulative share before the item, annual units, unit cost and minutes per count to get ABC class, counts per year and count hours.",
+      "eyebrow": "Free cycle count tool",
+      "heroTitle": "ABC Inventory Value & Cycle Count Classifier",
+      "heroLead": "Classify SKUs by value share and set a count frequency that spends time on the items that matter.",
+      "metaPills": [
+        "No sign-up",
+        "ABC classes",
+        "Works on mobile"
+      ],
+      "intro": "Counting every SKU every month is too much work for a small team, and counting nothing is worse. ABC classification sorts SKUs by cumulative annual usage value: A items are the few that carry most of the value, B items sit in the middle and C items are many but low value. This classifier assigns the class from cumulative value share, sets a count frequency and estimates annual count hours.",
+      "formulaTitle": "How the ABC class and count frequency are set",
+      "formulaLead": "The item's value share is added to the cumulative share before it. Class A ends at 80% of total value, B at 95% and C beyond 95%. Count frequency follows the class.",
+      "formulas": [
+        {
+          "label": "Item value share",
+          "code": "Item annual value ÷ Total annual value × 100",
+          "note": "Annual value is units used per year multiplied by unit cost."
+        },
+        {
+          "label": "Cumulative value share",
+          "code": "Cumulative share before the item + Item value share",
+          "note": "Sort SKUs from highest to lowest annual value before applying the cumulative test."
+        },
+        {
+          "label": "ABC class",
+          "code": "A if cumulative ≤ 80%, B if ≤ 95%, otherwise C",
+          "note": "The thresholds are conventions; adjust them if your stock profile needs a different split."
+        },
+        {
+          "label": "Annual count time",
+          "code": "Counts per year × Minutes per count ÷ 60",
+          "note": "Class A counts monthly, B quarterly and C annually in the default scheme."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Item annual value",
+            "1,400 units × $30 unit cost",
+            "$42,000"
+          ],
+          [
+            "Total annual value",
+            "All SKUs combined",
+            "$520,000"
+          ],
+          [
+            "Item value share",
+            "$42,000 ÷ $520,000",
+            "8.1%"
+          ],
+          [
+            "Cumulative share before",
+            "Sorted from highest value down",
+            "62.0%"
+          ],
+          [
+            "Cumulative share after",
+            "62.0% + 8.1%",
+            "70.1%"
+          ],
+          [
+            "ABC class",
+            "70.1% is within the 80% A band",
+            "A"
+          ],
+          [
+            "Counts per year",
+            "Class A frequency",
+            "12 counts"
+          ],
+          [
+            "Annual count time",
+            "12 × 25 minutes ÷ 60",
+            "5.0 hours"
+          ]
+        ]
+      },
+      "howToTitle": "How to classify SKUs and run a cycle count",
+      "steps": [
+        "Export or list every SKU with annual units used and unit cost. Multiply the two to get annual usage value for each item.",
+        "Sort the list from highest annual value to lowest and calculate a running cumulative share of total value.",
+        "Assign classes at the 80% and 95% cumulative thresholds, then count how many SKUs and how much value fall in each class.",
+        "Set count frequencies: monthly for A, quarterly for B and annually for C. Increase the frequency for high-theft or critical items even if they are low value.",
+        "Estimate count hours from SKU count, frequency and minutes per count. If the plan needs more hours than the team has, adjust the frequencies rather than abandoning the plan.",
+        "Run the counts on the schedule, record counted versus expected and recount any variance above your tolerance before adjusting the ledger."
+      ],
+      "notes": [
+        {
+          "heading": "ABC is about value, not importance",
+          "body": "A low-value item can still be critical: a $2 gasket that stops a machine or a $1 part that holds a best-selling kit together. ABC classification handles value concentration, not business risk. Review critical low-value SKUs separately and give them a higher count frequency or a higher service level in the reorder point calculation. The class is a starting schedule, not a judgment about which items matter."
+        },
+        {
+          "heading": "Count hours need to fit the team",
+          "body": "A cycle count plan that assumes fifty hours a month will be abandoned after the second month. Start with the hours the team can realistically protect, usually two to four hours a week, and allocate them to the highest-value classes first. It is better to count twenty A items accurately every month than to plan a perfect schedule nobody follows."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What are the usual ABC classification thresholds?",
+          "a": "The common convention is 80% of annual usage value for class A, the next 15% for class B and the final 5% for class C. Some teams use 70/20/10 or 80/15/5. The thresholds should match how concentrated value is in your stock."
+        },
+        {
+          "q": "How often should class A items be counted?",
+          "a": "Monthly is a common starting frequency for A items, quarterly for B and annually for C. High-theft, high-value or critical items can be counted more often, while stable low-value items can be counted less."
+        },
+        {
+          "q": "What if annual units times unit cost does not match the item annual value?",
+          "a": "It usually means the two numbers come from different periods, different units or a cost update. Recheck the annual units and unit cost before using the item in the ABC sort; a mismatch distorts the cumulative share for every SKU below it."
+        }
+      ],
+      "calc": {
+        "title": "ABC Inventory Value & Cycle Count Classifier",
+        "subtitle": "Item value and cumulative share to ABC class, count frequency and count hours.",
+        "kicker": "ABC classification",
+        "note": "Sort SKUs by annual value before classifying. Cumulative share decides the class.",
+        "presets": [
+          {
+            "key": "class-a-item",
+            "label": "Class A item · $42,000",
+            "values": {
+              "itemAnnualValue": 42000,
+              "totalAnnualValue": 520000,
+              "cumulativePctBefore": 62,
+              "annualUnits": 1400,
+              "unitCost": 30,
+              "minutesPerCount": 25
+            }
+          },
+          {
+            "key": "class-b-item",
+            "label": "Class B item · $12,000",
+            "values": {
+              "itemAnnualValue": 12000,
+              "totalAnnualValue": 520000,
+              "cumulativePctBefore": 82,
+              "annualUnits": 600,
+              "unitCost": 20,
+              "minutesPerCount": 20
+            }
+          },
+          {
+            "key": "class-c-item",
+            "label": "Class C item · $1,800",
+            "values": {
+              "itemAnnualValue": 1800,
+              "totalAnnualValue": 520000,
+              "cumulativePctBefore": 96,
+              "annualUnits": 120,
+              "unitCost": 15,
+              "minutesPerCount": 15
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "itemAnnualValue",
+            "label": "Item annual usage value",
+            "type": "number",
+            "default": 42000,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "totalAnnualValue",
+            "label": "Total annual usage value",
+            "type": "number",
+            "default": 520000,
+            "min": 1,
+            "step": 1000,
+            "prefix": "$"
+          },
+          {
+            "key": "cumulativePctBefore",
+            "label": "Cumulative share before item",
+            "type": "range",
+            "default": 62,
+            "min": 0,
+            "max": 99,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "annualUnits",
+            "label": "Annual units used",
+            "type": "number",
+            "default": 1400,
+            "min": 0,
+            "step": 10
+          },
+          {
+            "key": "unitCost",
+            "label": "Unit cost",
+            "type": "number",
+            "default": 30,
+            "min": 0,
+            "step": 0.5,
+            "prefix": "$"
+          },
+          {
+            "key": "minutesPerCount",
+            "label": "Minutes per count",
+            "type": "number",
+            "default": 25,
+            "min": 1,
+            "max": 240,
+            "step": 5,
+            "unit": "min"
+          }
+        ],
+        "compute": "var itemValue=Math.max(0,Number(v.itemAnnualValue));var totalValue=Math.max(1,Number(v.totalAnnualValue));var before=Math.min(99,Math.max(0,Number(v.cumulativePctBefore)));var units=Math.max(0,Number(v.annualUnits));var unitCost=Math.max(0,Number(v.unitCost));var minutes=Math.max(1,Number(v.minutesPerCount));var valueShare=itemValue/totalValue*100;var cumulativePct=before+valueShare;var abcClass=cumulativePct<=80?'A':(cumulativePct<=95?'B':'C');var countsPerYear=abcClass==='A'?12:(abcClass==='B'?4:1);var countMinutes=countsPerYear*minutes;var countHours=countMinutes/60;var itemUnitsValue=units*unitCost;var valueCheckPct=itemValue>0?itemUnitsValue/itemValue*100:0;return {abcClass:abcClass,countsPerYear:countsPerYear,countHours:countHours,valueShare:valueShare,cumulativePct:cumulativePct,itemUnitsValue:itemUnitsValue,valueCheckPct:valueCheckPct,countMinutes:countMinutes,annualUnits:units,unitCost:unitCost};",
+        "results": [
+          {
+            "key": "abcClass",
+            "label": "ABC class",
+            "format": "text",
+            "sub": "Based on cumulative value share"
+          },
+          {
+            "key": "countsPerYear",
+            "label": "Counts per year",
+            "format": "integer",
+            "sub": "A monthly, B quarterly, C annually"
+          },
+          {
+            "key": "countHours",
+            "label": "Count hours per year",
+            "format": "number",
+            "digits": 2,
+            "sub": "Counts × minutes per count"
+          },
+          {
+            "key": "valueShare",
+            "label": "Item value share",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Item value ÷ total value"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "cumulativePct",
+            "label": "Cumulative share after item",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "itemUnitsValue",
+            "label": "Units × unit cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "valueCheckPct",
+            "label": "Units value vs item value",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "annualUnits",
+            "label": "Annual units used",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "unitCost",
+            "label": "Unit cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "countMinutes",
+            "label": "Count minutes per year",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.abcClass === 'A'",
+            "level": "info",
+            "text": "Class A items carry most of the value. Count them monthly and check reorder points before any promotion or bulk sale."
+          },
+          {
+            "when": "m.valueCheckPct > 105 || m.valueCheckPct < 95",
+            "level": "warn",
+            "text": "Annual units times unit cost does not match the item annual value. Recheck the units and cost so the ABC sort is not distorted."
+          },
+          {
+            "when": "v.cumulativePctBefore > 92",
+            "level": "info",
+            "text": "The cumulative share is already high before this item. Check that the SKU list is sorted by annual value and that the total includes every item."
+          },
+          {
+            "when": "m.countMinutes > 0",
+            "level": "ok",
+            "text": "Schedule counts by class and record variances. Recount any variance above tolerance before adjusting the ledger."
+          }
+        ],
+        "copy": {
+          "title": "STOCKPAR — ABC CYCLE COUNT CLASS",
+          "lines": [
+            "Item value: {itemAnnualValue} · total value: {totalAnnualValue} · value share: {valueShare}",
+            "Cumulative share before: {cumulativePctBefore}% · after: {cumulativePct} · ABC class: {abcClass}",
+            "Counts per year: {countsPerYear} · minutes per count: {minutesPerCount} · count hours: {countHours}",
+            "Units × unit cost: {itemUnitsValue} ({valueCheckPct} of item value)"
+          ],
+          "footer": "Review the ABC split after a major demand change. Give critical low-value items a higher count frequency if needed."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "reorder point calculator safety stock",
+    "inventory reorder point spreadsheet",
+    "eoq calculator with safety stock",
+    "inventory turnover days of supply",
+    "abc inventory analysis spreadsheet",
+    "cycle count schedule template",
+    "small business stock control template",
+    "safety stock formula lead time",
+    "inventory par level calculator",
+    "warehouse cycle counting plan",
+    "stock reorder spreadsheet template",
+    "inventory carrying cost calculator",
+    "abc classification inventory template",
+    "par level calculation formula",
+    "small team inventory count sheet"
+  ],
+  "guides": [
+    "reorder-point-safety-stock-formula",
+    "inventory-turnover-abc-cycle-count"
+  ]
+}

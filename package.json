@@ -1,0 +1,16 @@
+{
+  "name": "stockpar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StockPar — modern calculators and offline spreadsheets for Small teams managing physical stock counts and reorders.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0"
+  }
+}
