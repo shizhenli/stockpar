@@ -6,7 +6,7 @@
   "tagline": "Small-Team Stock Counting & Reorder Control",
   "siteUrl": "https://stockpar.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_QweSTFPNOpPTfL395OaR4",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1856,5 +1856,7 @@
   "guides": [
     "reorder-point-safety-stock-formula",
     "inventory-turnover-abc-cycle-count"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
